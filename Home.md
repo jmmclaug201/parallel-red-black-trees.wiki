@@ -31,6 +31,7 @@ We will structure our project based on pseudocode and algorithm descriptions fro
   - [Springer](https://link.springer.com/chapter/10.1007/978-3-319-03089-0_4)
 - Lock-free:
   - [PDF](https://home.cs.umanitoba.ca/~hacamero/Research/RBTreesKim.pdf)
+
 We will also explore additional literature on Parallel Red-Black Trees.
 
 ## Goals and Deliverables
