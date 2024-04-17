@@ -30,8 +30,6 @@ Nice to haves:
 1. Create a parallel red-black tree implementation that allows for mixed tests (deletes and inserts in the same test case). This has the added complexity of dealing with the case where an insert and delete want to simultaneously update the same value in the tree, and some ordering needs to be imposed on the two operations. As far as we know, this has not been done before.
 2. Fine-grained or ticket-based locking implementation of RBT, as well as a performance analysis of the lock-based vs. lock-free versions. We decided to have the locking version be an extra goal to better focus on the lock-free implementation.
 
-You can find our updated project timeline (in half-week increments) on the next page.
-
 ## Plans for the Poster Session
 
 As of now, we plan to focus our poster on speedup graphs showing our parallel performance and scalability. We plan on presenting:
