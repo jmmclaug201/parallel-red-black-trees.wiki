@@ -19,10 +19,16 @@ Depending on our progress with the lock-free implementation, testing, and experi
 
 | Time          | Claire                                          | Joe                                           |
 |---------------|-------------------------------------------------|-----------------------------------------------|
-| Week 4.0      | Implement helper functions for local areas...   | Implement helper functions for local areas... |
+| Week 4.0      | Implement helper functions for local areas
+(markers and labels) to support bulk_insert
+and bulk_delete   | Implement helper functions for local areas
+(markers and labels) to support bulk_insert
+and bulk_delete |
 | Week 5.0      | Draft bulk_insert function                      | Draft bulk_delete function                   |
 | Week 5.0      | Look over and revise bulk_insert function       | Look over and revise bulk_delete function    |
-| Week 5.5      | Continue work from week 5.0. If time...        | Continue work from week 5.0. If time...      |
+| Week 5.5      | Continue work from week 5.0. If time,
+work on “nice to have" tasks        | Continue work from week 5.0. If time,
+work on “nice to have" tasks      |
 | Week 6.0      | Perform experiments on PSC/Xeon Phi             | Perform experiments on GHC machines           |
 | Week 6.5      | Finalize items for presentation and website     | Finalize items for presentation and website |
 
