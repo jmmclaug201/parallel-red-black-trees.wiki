@@ -1,6 +1,5 @@
 # Concurrent, Lock-free Red-Black Trees
 
----
 **Claire C. Chen**  
 School of Computer Science  
 Carnegie Mellon University  
@@ -12,6 +11,7 @@ School of Computer Science
 Carnegie Mellon University  
 Pittsburgh, PA  
 [jmmclaug@andrew.cmu.edu](mailto:jmmclaug@andrew.cmu.edu)  
+---
 **CMU 15-418 Parallel Computer Architecture and Programming**  
 *Final Project Report*  
 *May 5, 2024*
