@@ -1,18 +1,11 @@
 # Concurrent, Lock-free Red-Black Trees
 
-**Claire C. Chen**  
-School of Computer Science  
-Carnegie Mellon University  
-Pittsburgh, PA  
-[ccz@cs.cmu.edu](mailto:ccz@cs.cmu.edu)  
-
-**Joseph McLaughlin**  
-School of Computer Science  
-Carnegie Mellon University  
-Pittsburgh, PA  
-[jmmclaug@andrew.cmu.edu](mailto:jmmclaug@andrew.cmu.edu)  
-
 ---
+| **Claire C. Chen**   | **Joseph McLaughlin**  
+| School of Computer Science  | School of Computer Science  
+| Carnegie Mellon University  | Carnegie Mellon University  
+| Pittsburgh, PA  | Pittsburgh, PA  
+| [ccz@cs.cmu.edu](mailto:ccz@cs.cmu.edu)  | [jmmclaug@andrew.cmu.edu](mailto:jmmclaug@andrew.cmu.edu)  
 
 **CMU 15-418 Parallel Computer Architecture and Programming**  
 *Final Project Report*  
